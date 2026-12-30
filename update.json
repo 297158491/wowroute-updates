@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "v2026.12.31.2",
+  "version": "v2026.12.31.3",
   "versionName": "阿拉希高地版",
-  "publishedAt": "2026-12-31 01:45:00",
-  "notes": "辰辰快乐器 v2026.12.31.2 · 阿拉希高地版：脱战喝水蓝满立即起身继续打怪，吃食物保持原逻辑；修复自动更新版本比较防止旧清单覆盖新版",
+  "publishedAt": "2026-12-31 01:59:38",
+  "notes": "辰辰快乐器 v2026.12.31.3 · 阿拉希高地版：更新改为只检查+弹窗提示，点「立即更新」才下载替换；保留喝水蓝满提前起身",
   "package": {
-    "url": "https://aka.doubaocdn.com/s/er0MecG697",
-    "sha256": "709D13AE5C72DA1318645F8E36095F06108B71F900CF32F6FECA341EB1229776",
-    "size": 333276
+    "url": "https://aka.doubaocdn.com/s/MRNnrMjuvG",
+    "sha256": "0EB9F20F3878B9B7872DF14026CA6C015709191A7E03BFFF0F0BA7A49FBE9A6E",
+    "size": 334228
   },
   "files": [
     {
       "path": "界面.ps1",
-      "sha256": "61342ADD48C7D25067733EDCDAB1D43E10237C907D871AD4023E07000F68DEF2",
-      "size": 1009879
+      "sha256": "81F05F89B26DA96CAD7DB63066B877EAFD01273C79920CD973D0CE7F503DD50F",
+      "size": 1012605
     },
     {
       "path": "自动更新.ps1",
-      "sha256": "55A3528C4ECBCA84DD25E1190943891B1C86EAEC56DF8E4FF26C2AADD075F0A7",
-      "size": 21112
+      "sha256": "B167E7F64D38C48BFEFF4148022D0C3F5F5A3D7F6841FFD9D681B459A20999D0",
+      "size": 21130
     },
     {
       "path": "web/server.py",
-      "sha256": "85C9F2EA79CD8E2B8C0008D61A0597C2A615DC70079B6B6D5615F3770263D9DB",
+      "sha256": "65C4F99B0991FCBA36249E5E72C4D784A4765A78C679EFD94152927AC1AA4FD5",
       "size": 69434
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "path": "版本记录.md",
-      "sha256": "D89D3D39E851B2C77DDA13B0D79FE58382E917136EFB2D897752E1EB982EFED8",
-      "size": 10538
+      "sha256": "4832F844110B39E6A90BC52797C47CA6FFFE09E69C4E84524D232BB1190A2AD2",
+      "size": 11267
     }
   ]
 }
