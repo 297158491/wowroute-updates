@@ -1,6 +1,64 @@
 {
   "schema": 1,
-  "version": "v0.0.0",
-  "versionName": "placeholder",
-  "files": []
+  "version": "v2026.12.31.1",
+  "versionName": "阿拉希高地版",
+  "publishedAt": "2026-12-31 01:37:53",
+  "notes": "辰辰快乐器 v2026.12.31.1 · 阿拉希高地版",
+  "package": {
+    "url": "https://aka.doubaocdn.com/s/UvDWpsGT0V",
+    "sha256": "CC338B2079BDB6CFF6E7F649B3446B9D9BBBAA0DA8AB77FD0A9AFC1F98A684BA",
+    "size": 332539
+  },
+  "files": [
+    {
+      "path": "界面.ps1",
+      "sha256": "483C1ED542E37699F9A12A9CCA15EA21CF6C0B9871423738F19E2AC74C4DE4B2",
+      "size": 1008887
+    },
+    {
+      "path": "自动更新.ps1",
+      "sha256": "43AA6510B9ACA0DF4B04529BC1E1CB87F7A1B18153145D39D9868C7EEC743C7B",
+      "size": 20362
+    },
+    {
+      "path": "web/server.py",
+      "sha256": "E730C1273957DEE3D7F435B3F57E48EA9D7C4A7B00168C0830B395F47D6775D9",
+      "size": 69434
+    },
+    {
+      "path": "web/send-game.ps1",
+      "sha256": "84B359128DA8066D1C85F345F26C0E6FD7B9AB3F9BC8692AB4912F7204CDC2D8",
+      "size": 9171
+    },
+    {
+      "path": "web/README.md",
+      "sha256": "5358355656FE05AFEE49CFE9A2452252C817A9CA93209D36AB766548BC65AC4F",
+      "size": 3470
+    },
+    {
+      "path": "web/启动辰辰网页版.vbs",
+      "sha256": "4B29624443E0BA5DD18902FE0A3D421BFFDAA64E4C7EB04A2A625CCE9D9594BE",
+      "size": 1022
+    },
+    {
+      "path": "web/static/app.js",
+      "sha256": "E8350AB239C6CA1AA06DE205DB5F2B75868254DF717FA6519E43208F53F1370A",
+      "size": 119317
+    },
+    {
+      "path": "web/static/index.html",
+      "sha256": "6D8A99FEDA93266F2E8B5035AA3084993193E3D27F11F514019A1D3DAEDB2ED3",
+      "size": 2168
+    },
+    {
+      "path": "web/static/style.css",
+      "sha256": "A4E36DD55CED8937B235D2B5F09E51276D42BA35B11197EA0BF49F186079F203",
+      "size": 19053
+    },
+    {
+      "path": "版本记录.md",
+      "sha256": "528CAEC400720F755181A219591BB5D4B71E3A7C05A4F45FF4C73E9382AAEB08",
+      "size": 10229
+    }
+  ]
 }
